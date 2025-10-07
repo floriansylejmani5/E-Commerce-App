@@ -1,0 +1,31 @@
+{
+  "name": "florian-ecommerce",
+  "version": "1.0.0",
+  "description": "E-commerce website built with React and MongoDB",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "start": "cd backend && npm start",
+    "test": "cd backend && npm test && cd ../frontend && npm test"
+  },
+  "keywords": [
+    "ecommerce",
+    "react",
+    "mongodb",
+    "nodejs",
+    "express"
+  ],
+  "author": "Florian Sylejmani",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
+}
